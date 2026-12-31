@@ -87,10 +87,8 @@ def save_seen(seen):
 def is_local_news(title, body=""):
     text = (title + " " + body).lower()
     keywords = [
-        "Meerut", "Mawana", "Hastinapur", "Modinagar", "Modi nagar",
-        "मोदीनगर", "मवाना", "हस्तिनापुरा", "मेरठ",
-        "Khatauli", "Chota Mawana", "Modipuram", "incholi",
-        "Khatauli", "मोदीपुरम", "meerut"
+        "meerut", "मेरठ", "sardhana", "सरधना", "mawana", "मवाना", "modinagar", "Khatauli",
+        "hastinapur", "हस्तिनापुर", "modipuram", "मोदीपुरम"
     ]
     return any(k in text for k in keywords)
 
